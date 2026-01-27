@@ -1,0 +1,31 @@
+this is where content for dispay should be placed
+
+when changes should be made to my portfolio, the app
+should work the same with different "data"
+
+
+
+
+
+    Headlines
+
+
+          I'm a developer who obsesses over the perfect Git workflow and
+          building tools that actually help people. Currently exploring the
+          third dimension in my Lab
+
+
+
+          Full Stack Developer focused on perfect workflows, clean architecture,
+          and intuitive tools. Currently engineering a Satisfactory Calculator 
+          and exploring 3D web experiences.
+
+
+
+          I am a Software Engineer who prioritizes structure and simplicity. I
+          build performant applications where every piece is placed with intention.
+
+
+
+          I build lean, performant web applications where form follows function.
+          No bloat. No wasted bytes. No piece placed without intention.
